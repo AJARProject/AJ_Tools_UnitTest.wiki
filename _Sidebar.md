@@ -9,6 +9,7 @@
 * Practice
 
   * [Component methods](https://github.com/AJARProject/AJ_Tools_UnitTest/wiki/3.-Component-methods)
+  * [UnitTest Class](https://github.com/AJARProject/AJ_Tools_UnitTest/wiki/6.-AJ_UnitTest-Class)
   * [Properties list](https://github.com/AJARProject/AJ_Tools_UnitTest/wiki/4.-Properties-list)
   * [Tips to know](https://github.com/AJARProject/AJ_Tools_UnitTest/wiki/5.-Tips-to-know)
 
