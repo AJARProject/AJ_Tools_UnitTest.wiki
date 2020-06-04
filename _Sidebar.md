@@ -24,4 +24,5 @@
 
   * [Méthodes du composant](https://github.com/AJARProject/AJ_Tools_UnitTest/wiki/FR---3.-Méthodes-du-composant)
   * [Liste des propriétés](https://github.com/AJARProject/AJ_Tools_UnitTest/wiki/FR---4.-Liste-des-propriétés)
+  * [UnitTest Classe](https://github.com/AJARProject/AJ_Tools_UnitTest/wiki/FR--6.-AJ_UnitTest-Class)
   * [Informations utiles](https://github.com/AJARProject/AJ_Tools_UnitTest/wiki/FR---5.-Informations-utiles)
