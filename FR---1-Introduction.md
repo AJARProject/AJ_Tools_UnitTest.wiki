@@ -12,4 +12,4 @@ Ces 2 articles ont été les principales références qui m'ont inspiré à dév
 
 [Javascript testing unit functional integration](https://www.sitepoint.com/javascript-testing-unit-functional-integration/ )
 
-[Rethinking unit test](https://medium.com/javascript-scene/rethinking-unit-test-assertions-55f59358253f)
+[Rethinking unit test assertions](https://medium.com/javascript-scene/rethinking-unit-test-assertions-55f59358253f)
