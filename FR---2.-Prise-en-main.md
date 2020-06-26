@@ -8,9 +8,9 @@ Voici comment le composant va reconnaître une méthode de test unitaire : La pr
 
 Ensuite, vous pouvez créer un nouvel objet test en appelant la méthode New AJ_Tools_UT_describe :
 
-````
+```4d
    $test:= New AJ_Tools_UT_describe ("AJ_Tools_UT_assert";Current method name;"AJ_Tools_UT Tests")
-````
+```
 
 :warning: **Seulement un "New AJ_Tools_UT_describe" est possible par méthode !**
 
@@ -18,7 +18,7 @@ Vous pouvez alors définir les 4 propriétés obligatoires et appeler la fonctio
 
 Dans cet exemple, nous testons la méthode zz_max qui renvoie la valeur maximale passée en paramètre :
 
-````
+```4d
     // __UNIT_TEST
 
    $test:= New AJ_Tools_UT_describe ("Test the zz_max_method";Current method name;"Math")
@@ -34,7 +34,7 @@ Dans cet exemple, nous testons la méthode zz_max qui renvoie la valeur maximale
    $test.expected:=1
    $test.actual:=zz_max (1;1)
    $test.assert()
-````
+```
 
 Vous pouvez ajouter autant d'assertions que nécessaire pour vos tests.
 
