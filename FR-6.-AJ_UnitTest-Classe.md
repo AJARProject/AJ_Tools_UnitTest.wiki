@@ -19,7 +19,7 @@ retourne un objet de test unitaire avec la fonction membre "assert". Cet objet a
 Création d'un nouveau test. Un test peut alors faire des assertions multiples. Un seul test doit être créé par méthode.
 
 ## Exemple
-```
+```4d
   // __UNIT_TEST
 
 $test:=AJ_UnitTest .new("Sum()";Current method name;"Math")
