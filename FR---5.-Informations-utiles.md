@@ -10,7 +10,7 @@ Il est possible d'exécuter les tests en mode compilé. Cependant, vous devez av
 
 Il est recommandé d'écrire une méthode de wrapper pour le "New AJ_Tools_UT_describe". Elle vous permettra de supprimer le composant lors de la construction de l'application finale. Voici un exemple de code pour écrire une méthode wrapper qui passera au compilateur une fois le composant supprimé :
 
-````
+```4d
     // New UnitTest_Describe($1;$2;$3)
     // Avec cette méthode de wrapper, vous pouvez maintenant retirer le composant lorsque vous construisez une application.
 
@@ -36,4 +36,4 @@ Il est recommandé d'écrire une méthode de wrapper pour le "New AJ_Tools_UT_de
         EXECUTE METHOD("New AJ_Tools_UT_describe";$0;$1;$2;$3)
      End case 
    End if
-````
+```
